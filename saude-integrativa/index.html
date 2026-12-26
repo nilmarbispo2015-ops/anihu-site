@@ -9,11 +9,11 @@
   <script src="/nav.js" defer></script>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
-    :root{--navy:#071022;--navy2:#0d1a35;--gold:#C9A84C;--gold-light:#e8c97a;--white:#fff;--gray:#8a9ab5;--text:#d4dbe8}
+    :root{--navy:#0b0a08;--navy2:#15130f;--gold:#C9A84C;--gold-light:#e8c97a;--white:#fff;--gray:#9a948a;--text:#c9c3b7}
     *{margin:0;padding:0;box-sizing:border-box}
     body{background:var(--navy);color:var(--text);font-family:'Inter',sans-serif}
 
-    .hero{min-height:70vh;background:linear-gradient(135deg,#040d1c 0%,#071022 60%,#0a1628 100%);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:60px;padding:110px 80px 80px;position:relative;overflow:hidden}
+    .hero{min-height:70vh;background:linear-gradient(135deg,#070605 0%,#0b0a08 60%,#110f0b 100%);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:60px;padding:110px 80px 80px;position:relative;overflow:hidden}
     .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 55% 70% at 70% 50%,rgba(201,168,76,0.06) 0%,transparent 70%)}
     .hero-content{position:relative}
     .hero-eyebrow{font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
@@ -41,11 +41,11 @@
     .pilares-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
     .pilar{padding:48px 40px;position:relative;overflow:hidden;transition:background .3s}
     .pilar-vitaminas-im{background:var(--navy)}
-    .pilar-vitaminas-iv{background:#080f20}
-    .pilar-homeopatia{background:#080f20}
+    .pilar-vitaminas-iv{background:#0d0b08}
+    .pilar-homeopatia{background:#0d0b08}
     .pilar-florais{background:var(--navy)}
     .pilar::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .35s}
-    .pilar:hover{background:#0f1f3d !important}
+    .pilar:hover{background:#19160f !important}
     .pilar:hover::before{transform:scaleX(1)}
     .pilar-icon{font-size:2.4rem;margin-bottom:20px;display:block}
     .pilar h3{font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:var(--white);margin-bottom:8px;font-weight:300}
@@ -89,7 +89,7 @@
     .faq-a{display:none;padding:0 0 22px;font-size:.9rem;color:var(--gray);line-height:1.85;max-width:760px}
     .faq-a.open{display:block}
 
-    .cta-banner{background:linear-gradient(135deg,#040d1c,#071022);border-top:1px solid rgba(201,168,76,.2);padding:90px 60px;text-align:center}
+    .cta-banner{background:linear-gradient(135deg,#070605,#0b0a08);border-top:1px solid rgba(201,168,76,.2);padding:90px 60px;text-align:center}
     .cta-banner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3.4rem);font-weight:300;color:var(--white);margin-bottom:16px;line-height:1.15}
     .cta-banner h2 em{color:var(--gold);font-style:italic}
     .cta-banner p{color:var(--gray);margin-bottom:36px;max-width:500px;margin-left:auto;margin-right:auto}
@@ -136,34 +136,34 @@
       <line x1="240" y1="190" x2="100" y2="280" stroke="rgba(201,168,76,0.15)" stroke-width="0.5"/>
       <line x1="240" y1="190" x2="380" y2="280" stroke="rgba(201,168,76,0.15)" stroke-width="0.5"/>
       <!-- Centro -->
-      <circle cx="240" cy="190" r="40" fill="#0d1a35" stroke="#C9A84C" stroke-width="1.5"/>
+      <circle cx="240" cy="190" r="40" fill="#15130f" stroke="#C9A84C" stroke-width="1.5"/>
       <rect x="230" y="174" width="20" height="32" rx="3" fill="#C9A84C" opacity="0.9"/>
       <rect x="224" y="180" width="32" height="20" rx="3" fill="#C9A84C" opacity="0.9"/>
       <!-- Vitaminas IV -->
-      <circle cx="240" cy="50" r="28" fill="#0d1a35" stroke="#C9A84C" stroke-width="1"/>
-      <ellipse cx="240" cy="47" rx="12" ry="8" fill="#1a3a6a" stroke="#C9A84C" stroke-width="0.7"/>
+      <circle cx="240" cy="50" r="28" fill="#15130f" stroke="#C9A84C" stroke-width="1"/>
+      <ellipse cx="240" cy="47" rx="12" ry="8" fill="#2a2113" stroke="#C9A84C" stroke-width="0.7"/>
       <line x1="240" y1="55" x2="240" y2="65" stroke="#C9A84C" stroke-width="1"/>
       <circle cx="240" cy="47" r="3" fill="#C9A84C" opacity="0.6"/>
       <!-- Vitaminas IM -->
-      <circle cx="108" cy="75" r="28" fill="#0d1a35" stroke="#C9A84C" stroke-width="1"/>
-      <rect x="94" y="71" width="24" height="7" rx="3" fill="#1a3a6a" stroke="#C9A84C" stroke-width="0.6"/>
+      <circle cx="108" cy="75" r="28" fill="#15130f" stroke="#C9A84C" stroke-width="1"/>
+      <rect x="94" y="71" width="24" height="7" rx="3" fill="#2a2113" stroke="#C9A84C" stroke-width="0.6"/>
       <rect x="115" y="73" width="8" height="4" rx="2" fill="#C9A84C"/>
       <line x1="123" y1="75" x2="130" y2="75" stroke="#C9A84C" stroke-width="1.5"/>
       <!-- Homeopatia -->
-      <circle cx="372" cy="75" r="28" fill="#0d1a35" stroke="#C9A84C" stroke-width="1"/>
-      <rect x="360" y="62" width="16" height="22" rx="3" fill="#1a3a6a" stroke="#C9A84C" stroke-width="0.6"/>
+      <circle cx="372" cy="75" r="28" fill="#15130f" stroke="#C9A84C" stroke-width="1"/>
+      <rect x="360" y="62" width="16" height="22" rx="3" fill="#2a2113" stroke="#C9A84C" stroke-width="0.6"/>
       <rect x="362" y="58" width="12" height="5" rx="2" fill="#C9A84C"/>
       <rect x="361" y="70" width="14" height="1.5" rx="1" fill="#C9A84C" opacity="0.4"/>
       <rect x="361" y="74" width="14" height="1.5" rx="1" fill="#C9A84C" opacity="0.4"/>
       <!-- Florais -->
-      <circle cx="100" cy="282" r="28" fill="#0d1a35" stroke="#C9A84C" stroke-width="1"/>
+      <circle cx="100" cy="282" r="28" fill="#15130f" stroke="#C9A84C" stroke-width="1"/>
       <ellipse cx="100" cy="274" rx="5" ry="8" fill="#2a5c3f" opacity="0.8"/>
       <ellipse cx="100" cy="290" rx="5" ry="8" fill="#2a5c3f" opacity="0.8"/>
       <ellipse cx="92" cy="282" rx="8" ry="5" fill="#2a5c3f" opacity="0.8"/>
       <ellipse cx="108" cy="282" rx="8" ry="5" fill="#2a5c3f" opacity="0.8"/>
       <circle cx="100" cy="282" r="6" fill="#C9A84C"/>
       <!-- Equilíbrio -->
-      <circle cx="380" cy="282" r="28" fill="#0d1a35" stroke="#C9A84C" stroke-width="1"/>
+      <circle cx="380" cy="282" r="28" fill="#15130f" stroke="#C9A84C" stroke-width="1"/>
       <path d="M380 262 Q398 272 398 282 Q398 294 380 302 Q362 294 362 282 Q362 272 380 262Z" fill="#2a5c3f" opacity="0.8"/>
       <line x1="380" y1="262" x2="380" y2="302" stroke="#C9A84C" stroke-width="0.8" opacity="0.6"/>
       <line x1="380" y1="274" x2="392" y2="269" stroke="#C9A84C" stroke-width="0.6" opacity="0.5"/>
