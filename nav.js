@@ -37,6 +37,20 @@
     .nav-cta::after{display:none !important}
     .nav-cta:hover{background:var(--gold-light) !important;color:#1a1507 !important}
 
+    /* Dropdown Protocolos */
+    .has-sub{position:relative}
+    .has-sub>a{cursor:pointer}
+    .has-sub>a .caret{display:inline-block;margin-left:6px;font-size:.7em;transition:transform .25s;opacity:.8}
+    .has-sub:hover>a .caret{transform:rotate(180deg)}
+    .submenu{position:absolute;top:calc(100% + 14px);left:-18px;min-width:230px;background:rgba(11,10,8,.98);
+      backdrop-filter:blur(14px);border:1px solid var(--line);padding:10px 0;display:none;flex-direction:column;gap:0}
+    .has-sub:hover .submenu{display:flex}
+    .submenu::before{content:'';position:absolute;top:-14px;left:0;right:0;height:14px}
+    .submenu li{display:block}
+    .submenu a{display:block;padding:10px 22px;font-size:.84rem;white-space:nowrap;opacity:.85}
+    .submenu a::after{display:none}
+    .submenu a:hover{color:var(--gold);opacity:1;background:rgba(201,168,76,.06)}
+
     .nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
     .nav-toggle span{display:block;width:24px;height:2px;background:var(--gold);transition:.3s}
 
@@ -64,6 +78,9 @@
         flex-direction:column;padding:26px 20px;gap:22px;border-bottom:1px solid var(--line)}
       .nav-links.open{display:flex}
       .nav-toggle{display:flex}
+      .submenu{position:static;display:flex;border:none;background:transparent;backdrop-filter:none;padding:4px 0 8px 14px;min-width:0}
+      .has-sub>a .caret{display:none}
+      .submenu a{padding:8px 0;opacity:.8}
       .footer-inner{grid-template-columns:1fr;gap:32px}
       .footer-bottom{flex-direction:column;gap:10px;text-align:center}
     }
@@ -76,11 +93,17 @@
     </button>
     <ul class="nav-links">
       <li><a href="/" data-page="/">Início</a></li>
-      <li><a href="/harmonizacao-facial" data-page="/harmonizacao-facial">Equilíbrio 360</a></li>
-      <li><a href="/harmonizacao-corporal" data-page="/harmonizacao-corporal">Body Sculpt</a></li>
-      <li><a href="/stria-regen" data-page="/stria-regen">Stria Regen</a></li>
-      <li><a href="/endolaser" data-page="/endolaser">Endolaser</a></li>
-      <li><a href="/drenagem-lipofuncional" data-page="/drenagem-lipofuncional">Drenagem</a></li>
+      <li class="has-sub">
+        <a>Protocolos <span class="caret">▾</span></a>
+        <ul class="submenu">
+          <li><a href="/harmonizacao-facial" data-page="/harmonizacao-facial">Protocolo Equilíbrio 360</a></li>
+          <li><a href="/profile-triad" data-page="/profile-triad">Profile Triad</a></li>
+          <li><a href="/harmonizacao-corporal" data-page="/harmonizacao-corporal">Body Sculpt</a></li>
+          <li><a href="/stria-regen" data-page="/stria-regen">Stria Regen</a></li>
+          <li><a href="/endolaser" data-page="/endolaser">Endolaser</a></li>
+          <li><a href="/drenagem-lipofuncional" data-page="/drenagem-lipofuncional">Drenagem linfática</a></li>
+        </ul>
+      </li>
       <li><a href="/blog" data-page="/blog">Blog</a></li>
       <li><a href="https://wa.me/5511966504825?text=Olá!+Gostaria+de+agendar+uma+avaliação." target="_blank" class="nav-cta">Agendar</a></li>
     </ul>
@@ -102,6 +125,7 @@
         <h4>Procedimentos</h4>
         <ul>
           <li><a href="/harmonizacao-facial">Protocolo Equilíbrio 360</a></li>
+          <li><a href="/profile-triad">Profile Triad</a></li>
           <li><a href="/harmonizacao-corporal">Body Sculpt</a></li>
           <li><a href="/stria-regen">Stria Regen</a></li>
           <li><a href="/endolaser">Endolaser</a></li>
