@@ -101,8 +101,6 @@
           <li><a href="/lips-code" data-page="/lips-code">Lips Code</a></li>
           <li><a href="/harmonizacao-corporal" data-page="/harmonizacao-corporal">Body Sculpt</a></li>
           <li><a href="/stria-regen" data-page="/stria-regen">Stria Regen</a></li>
-          <li><a href="/endolaser" data-page="/endolaser">Endolaser</a></li>
-          <li><a href="/drenagem-lipofuncional" data-page="/drenagem-lipofuncional">Drenagem linfática</a></li>
         </ul>
       </li>
       <li><a href="/blog" data-page="/blog">Blog</a></li>
@@ -130,8 +128,6 @@
           <li><a href="/lips-code">Lips Code</a></li>
           <li><a href="/harmonizacao-corporal">Body Sculpt</a></li>
           <li><a href="/stria-regen">Stria Regen</a></li>
-          <li><a href="/endolaser">Endolaser</a></li>
-          <li><a href="/drenagem-lipofuncional">Drenagem lipofuncional</a></li>
           <li><a href="/blog">Blog</a></li>
         </ul>
       </div>
