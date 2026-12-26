@@ -98,6 +98,7 @@
         <ul class="submenu">
           <li><a href="/harmonizacao-facial" data-page="/harmonizacao-facial">Protocolo Equilíbrio 360</a></li>
           <li><a href="/profile-triad" data-page="/profile-triad">Profile Triad</a></li>
+          <li><a href="/lips-code" data-page="/lips-code">Lips Code</a></li>
           <li><a href="/harmonizacao-corporal" data-page="/harmonizacao-corporal">Body Sculpt</a></li>
           <li><a href="/stria-regen" data-page="/stria-regen">Stria Regen</a></li>
           <li><a href="/endolaser" data-page="/endolaser">Endolaser</a></li>
@@ -126,6 +127,7 @@
         <ul>
           <li><a href="/harmonizacao-facial">Protocolo Equilíbrio 360</a></li>
           <li><a href="/profile-triad">Profile Triad</a></li>
+          <li><a href="/lips-code">Lips Code</a></li>
           <li><a href="/harmonizacao-corporal">Body Sculpt</a></li>
           <li><a href="/stria-regen">Stria Regen</a></li>
           <li><a href="/endolaser">Endolaser</a></li>
