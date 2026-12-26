@@ -76,8 +76,9 @@
     </button>
     <ul class="nav-links">
       <li><a href="/" data-page="/">Início</a></li>
-      <li><a href="/harmonizacao-facial" data-page="/harmonizacao-facial">Harmonização facial</a></li>
-      <li><a href="/harmonizacao-corporal" data-page="/harmonizacao-corporal">Harmonização corporal</a></li>
+      <li><a href="/harmonizacao-facial" data-page="/harmonizacao-facial">Equilíbrio 360</a></li>
+      <li><a href="/harmonizacao-corporal" data-page="/harmonizacao-corporal">Body Sculpt</a></li>
+      <li><a href="/stria-regen" data-page="/stria-regen">Stria Regen</a></li>
       <li><a href="/endolaser" data-page="/endolaser">Endolaser</a></li>
       <li><a href="/drenagem-lipofuncional" data-page="/drenagem-lipofuncional">Drenagem</a></li>
       <li><a href="/blog" data-page="/blog">Blog</a></li>
@@ -100,8 +101,9 @@
       <div class="footer-col">
         <h4>Procedimentos</h4>
         <ul>
-          <li><a href="/harmonizacao-facial">Harmonização facial</a></li>
-          <li><a href="/harmonizacao-corporal">Harmonização corporal</a></li>
+          <li><a href="/harmonizacao-facial">Protocolo Equilíbrio 360</a></li>
+          <li><a href="/harmonizacao-corporal">Body Sculpt</a></li>
+          <li><a href="/stria-regen">Stria Regen</a></li>
           <li><a href="/endolaser">Endolaser</a></li>
           <li><a href="/drenagem-lipofuncional">Drenagem lipofuncional</a></li>
           <li><a href="/blog">Blog</a></li>
