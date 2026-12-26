@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /catalogo
+
+Sitemap: https://www.drnilmarbispo.com.br/sitemap.xml
