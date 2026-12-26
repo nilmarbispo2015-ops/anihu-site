@@ -1,119 +1,71 @@
-// nav.js — inject shared nav + footer into every page
+// nav.js — injeta navegação + rodapé compartilhados em todas as páginas
 (function () {
   const currentPage = location.pathname.replace(/\/+$/, '') || '/';
 
   const navHTML = `
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --navy: #071022;
-      --navy2: #0d1a35;
-      --gold: #C9A84C;
-      --gold-light: #e8c97a;
-      --white: #ffffff;
-      --gray: #8a9ab5;
-      --text: #d4dbe8;
+    :root{
+      --black:#0b0a08; --black-soft:#15130f;
+      --gold:#c9a84c; --gold-light:#e4c779;
+      --ink:#f4f1e9; --muted:#9a948a; --line:rgba(201,168,76,.2);
     }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { background: var(--navy); color: var(--text); font-family: 'Inter', sans-serif; }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{background:var(--black);color:var(--ink);font-family:'Jost',sans-serif;font-weight:300}
 
     /* ── NAV ── */
-    #site-nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
-      background: rgba(7,16,34,0.96);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(201,168,76,0.2);
-      padding: 0 40px;
-      height: 70px;
-      display: flex; align-items: center; justify-content: space-between;
+    #site-nav{
+      position:fixed;top:0;left:0;right:0;z-index:1000;
+      background:rgba(11,10,8,.88);backdrop-filter:blur(14px);
+      border-bottom:1px solid var(--line);
+      padding:0 40px;height:70px;
+      display:flex;align-items:center;justify-content:space-between;
     }
-    .nav-logo {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.5rem; font-weight: 300; letter-spacing: 0.12em;
-      color: var(--gold); text-decoration: none;
+    .nav-logo{font-family:'Fraunces',serif;font-size:1.45rem;font-weight:400;letter-spacing:.16em;color:var(--gold);text-decoration:none}
+    .nav-logo span{color:var(--ink)}
+    .nav-links{display:flex;align-items:center;gap:26px;list-style:none}
+    .nav-links a{
+      font-size:.82rem;letter-spacing:.02em;color:var(--ink);text-decoration:none;
+      transition:color .25s;position:relative;font-weight:300;opacity:.85;
     }
-    .nav-logo span { color: var(--white); }
-    .nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
-    .nav-links a {
-      font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;
-      color: var(--text); text-decoration: none;
-      transition: color 0.25s;
-      position: relative;
-    }
-    .nav-links a::after {
-      content: ''; position: absolute; left: 0; bottom: -4px;
-      width: 0; height: 1px; background: var(--gold);
-      transition: width 0.25s;
-    }
-    .nav-links a:hover, .nav-links a.active { color: var(--gold); }
-    .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
-    .nav-cta {
-      background: var(--gold); color: var(--navy) !important;
-      padding: 9px 20px; border-radius: 2px; font-weight: 600;
-    }
-    .nav-cta::after { display: none !important; }
-    .nav-cta:hover { background: var(--gold-light) !important; color: var(--navy) !important; }
+    .nav-links a::after{content:'';position:absolute;left:0;bottom:-5px;width:0;height:1px;background:var(--gold);transition:width .25s}
+    .nav-links a:hover,.nav-links a.active{color:var(--gold);opacity:1}
+    .nav-links a:hover::after,.nav-links a.active::after{width:100%}
+    .nav-cta{background:var(--gold);color:#1a1507 !important;padding:9px 20px;border-radius:1px;font-weight:400;opacity:1 !important}
+    .nav-cta::after{display:none !important}
+    .nav-cta:hover{background:var(--gold-light) !important;color:#1a1507 !important}
 
-    /* Hamburger */
-    .nav-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
-    .nav-toggle span { display: block; width: 24px; height: 2px; background: var(--gold); transition: all 0.3s; }
+    .nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+    .nav-toggle span{display:block;width:24px;height:2px;background:var(--gold);transition:.3s}
 
     /* ── FOOTER ── */
-    #site-footer {
-      background: #040d1c;
-      border-top: 1px solid rgba(201,168,76,0.15);
-      padding: 60px 40px 30px;
-    }
-    .footer-inner {
-      max-width: 1100px; margin: 0 auto;
-      display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px;
-    }
-    .footer-brand .footer-logo {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.6rem; font-weight: 300; color: var(--gold);
-      letter-spacing: 0.12em; margin-bottom: 12px; display: block;
-    }
-    .footer-brand p { font-size: 0.85rem; color: var(--gray); line-height: 1.7; }
-    .footer-col h4 {
-      font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase;
-      color: var(--gold); margin-bottom: 16px;
-    }
-    .footer-col ul { list-style: none; }
-    .footer-col ul li { margin-bottom: 10px; }
-    .footer-col ul a { font-size: 0.85rem; color: var(--gray); text-decoration: none; transition: color 0.2s; }
-    .footer-col ul a:hover { color: var(--white); }
-    .footer-bottom {
-      max-width: 1100px; margin: 40px auto 0;
-      padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.06);
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 0.75rem; color: var(--gray);
-    }
+    #site-footer{background:#070605;border-top:1px solid var(--line);padding:68px 40px 34px}
+    .footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px}
+    .footer-brand .footer-logo{font-family:'Fraunces',serif;font-size:1.5rem;font-weight:400;color:var(--ink);letter-spacing:.16em;margin-bottom:14px;display:block}
+    .footer-brand p{font-size:.9rem;color:var(--muted);line-height:1.75;max-width:28em}
+    .footer-col h4{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;font-weight:400}
+    .footer-col ul{list-style:none}
+    .footer-col ul li{margin-bottom:11px}
+    .footer-col ul a,.footer-col ul li{font-size:.9rem;color:var(--muted);text-decoration:none;transition:color .2s}
+    .footer-col ul a:hover{color:var(--gold)}
+    .footer-bottom{max-width:1180px;margin:46px auto 0;padding-top:24px;border-top:1px solid rgba(201,168,76,.1);
+      display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#6f6a60}
 
     /* WhatsApp float */
-    .wpp-float {
-      position: fixed; bottom: 28px; right: 28px; z-index: 999;
-      width: 56px; height: 56px; border-radius: 50%;
-      background: #25D366; display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-      animation: pulse-wpp 2.5s infinite;
-      text-decoration: none;
-    }
-    .wpp-float svg { width: 28px; height: 28px; fill: white; }
-    @keyframes pulse-wpp {
-      0%,100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
-      50% { box-shadow: 0 4px 36px rgba(37,211,102,0.7); }
-    }
+    .wpp-float{position:fixed;bottom:28px;right:28px;z-index:999;width:56px;height:56px;border-radius:50%;
+      background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);text-decoration:none}
+    .wpp-float svg{width:28px;height:28px;fill:#fff}
 
-    @media (max-width: 768px) {
-      #site-nav { padding: 0 20px; }
-      .nav-links { display: none; position: absolute; top: 70px; left: 0; right: 0;
-        background: rgba(7,16,34,0.98); flex-direction: column; padding: 24px 20px;
-        gap: 20px; border-bottom: 1px solid rgba(201,168,76,0.2); }
-      .nav-links.open { display: flex; }
-      .nav-toggle { display: flex; }
-      .footer-inner { grid-template-columns: 1fr; gap: 32px; }
-      .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+    @media (max-width:860px){
+      #site-nav{padding:0 20px}
+      .nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:rgba(11,10,8,.98);
+        flex-direction:column;padding:26px 20px;gap:22px;border-bottom:1px solid var(--line)}
+      .nav-links.open{display:flex}
+      .nav-toggle{display:flex}
+      .footer-inner{grid-template-columns:1fr;gap:32px}
+      .footer-bottom{flex-direction:column;gap:10px;text-align:center}
     }
   </style>
 
@@ -124,12 +76,10 @@
     </button>
     <ul class="nav-links">
       <li><a href="/" data-page="/">Início</a></li>
-      <li><a href="/harmonizacao-facial" data-page="/harmonizacao-facial">Harmonização Facial</a></li>
-      <li><a href="/harmonizacao-corporal" data-page="/harmonizacao-corporal">Harmonização Corporal</a></li>
+      <li><a href="/harmonizacao-facial" data-page="/harmonizacao-facial">Harmonização facial</a></li>
+      <li><a href="/harmonizacao-corporal" data-page="/harmonizacao-corporal">Harmonização corporal</a></li>
       <li><a href="/endolaser" data-page="/endolaser">Endolaser</a></li>
-      <li><a href="/curativos" data-page="/curativos">Curativos</a></li>
       <li><a href="/drenagem-lipofuncional" data-page="/drenagem-lipofuncional">Drenagem</a></li>
-      <li><a href="/saude-integrativa" data-page="/saude-integrativa">Saúde Integrativa</a></li>
       <li><a href="/blog" data-page="/blog">Blog</a></li>
       <li><a href="https://wa.me/5511966504825?text=Olá!+Gostaria+de+agendar+uma+avaliação." target="_blank" class="nav-cta">Agendar</a></li>
     </ul>
@@ -145,44 +95,43 @@
     <div class="footer-inner">
       <div class="footer-brand">
         <span class="footer-logo">ANI·HU</span>
-        <p>by Dr. Nilmar Bispo · Estética Avançada<br>Referência em harmonização facial, corporal e Endolaser em São Paulo.</p>
+        <p>Enfermagem estética e dermatológica com o Enf. Nilmar Bispo. Harmonização facial e corporal, Endolaser e saúde integrativa em São Paulo.</p>
       </div>
       <div class="footer-col">
         <h4>Procedimentos</h4>
         <ul>
-          <li><a href="/harmonizacao-facial">Harmonização Facial</a></li>
-          <li><a href="/harmonizacao-corporal">Harmonização Corporal</a></li>
-          <li><a href="index.html">Endolaser</a></li>
+          <li><a href="/harmonizacao-facial">Harmonização facial</a></li>
+          <li><a href="/harmonizacao-corporal">Harmonização corporal</a></li>
+          <li><a href="/endolaser">Endolaser</a></li>
+          <li><a href="/drenagem-lipofuncional">Drenagem lipofuncional</a></li>
+          <li><a href="/blog">Blog</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Clínica</h4>
+        <h4>Contato</h4>
         <ul>
-          <li><a href="/#bio">Dr. Nilmar Bispo</a></li>
-          <li><a href="/blog">Blog</a></li>
-          <li><a href="https://wa.me/5511966504825" target="_blank">WhatsApp</a></li>
+          <li><a href="https://wa.me/5511966504825" target="_blank">WhatsApp (11) 96650-4825</a></li>
+          <li><a href="https://instagram.com/drnilmarbispo" target="_blank">@drnilmarbispo</a></li>
+          <li>São Bernardo do Campo</li>
+          <li>Tatuapé · Paulista</li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© ${new Date().getFullYear()} ANI-HU · Dr. Nilmar Bispo · Estética Avançada</span>
-      <span>São Bernardo do Campo · Tatuapé · Paulista</span>
+      <span>© ${new Date().getFullYear()} ANI-HU · Enf. Nilmar Bispo</span>
+      <span>São Paulo · Brasil</span>
     </div>
   </footer>
   `;
 
-  // Insert nav at top of body
   document.body.insertAdjacentHTML('afterbegin', navHTML);
-  // Insert footer at end of body
   document.body.insertAdjacentHTML('beforeend', footerHTML);
 
-  // Mark active link
   document.querySelectorAll('.nav-links a[data-page]').forEach(a => {
-    if (a.dataset.page && currentPage.startsWith(a.dataset.page) && a.dataset.page !== '') a.classList.add('active');
-    if (a.dataset.page === '' && (currentPage === '/' || currentPage === '')) a.classList.add('active');
+    if (a.dataset.page && currentPage.startsWith(a.dataset.page) && a.dataset.page !== '/') a.classList.add('active');
+    if (a.dataset.page === '/' && (currentPage === '/' || currentPage === '')) a.classList.add('active');
   });
 
-  // Push body content down for fixed nav
   document.body.style.paddingTop = '70px';
 
   // ── Google Analytics 4 ──
@@ -197,7 +146,6 @@
     gtag('js', new Date());
     gtag('config', GA_ID);
 
-    // ── Rastreamento de cliques nos botões de contato ──
     document.addEventListener('click', function (e) {
       const a = e.target.closest('a');
       if (!a || !a.href) return;
@@ -205,15 +153,9 @@
       const txt = (a.textContent || '').trim().toLowerCase();
       if (href.includes('wa.me') || href.includes('whatsapp')) {
         const isAgendar = txt.includes('agendar') || a.classList.contains('nav-cta');
-        gtag('event', isAgendar ? 'click_agendar' : 'click_whatsapp', {
-          event_category: 'contato',
-          event_label: location.pathname
-        });
+        gtag('event', isAgendar ? 'click_agendar' : 'click_whatsapp', { event_category: 'contato', event_label: location.pathname });
       } else if (href.includes('instagram.com')) {
-        gtag('event', 'click_instagram', {
-          event_category: 'contato',
-          event_label: location.pathname
-        });
+        gtag('event', 'click_instagram', { event_category: 'contato', event_label: location.pathname });
       }
     });
   })();

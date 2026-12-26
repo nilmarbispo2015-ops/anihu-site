@@ -3,466 +3,345 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ANI-HU · Dr. Nilmar Bispo — Estética Avançada em São Paulo</title>
-  <meta name="description" content="Dr. Nilmar Bispo, especialista em estética avançada com mais de 16 anos de experiência. Harmonização facial, corporal e Endolaser em São Paulo.">
-  <meta name="keywords" content="Dr Nilmar Bispo, estética avançada, harmonização facial, harmonização corporal, endolaser, São Paulo">
+  <title>Dr. Nilmar Bispo — Estética Avançada e Endolaser em São Paulo | ANI-HU</title>
+  <meta name="description" content="Harmonização facial e corporal, Endolaser e protocolos dermatológicos com o Enf. Nilmar Bispo. 16 anos de experiência e 3 unidades em São Paulo. Agende sua avaliação.">
+  <meta name="keywords" content="Dr Nilmar Bispo, estética avançada São Paulo, endolaser, harmonização facial, harmonização corporal, enfermagem estética">
+  <link rel="canonical" href="https://www.drnilmarbispo.com.br/">
+  <meta property="og:title" content="Dr. Nilmar Bispo — Estética Avançada e Endolaser em São Paulo">
+  <meta property="og:description" content="Harmonização facial e corporal, Endolaser e protocolos dermatológicos. 16 anos de experiência, 3 unidades em São Paulo.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
   <script src="/nav.js" defer></script>
   <style>
-    :root {
-      --navy: #071022;
-      --navy2: #0d1a35;
-      --gold: #C9A84C;
-      --gold-light: #e8c97a;
-      --white: #ffffff;
-      --gray: #8a9ab5;
-      --text: #d4dbe8;
+    :root{
+      --black:#0b0a08;        /* warm near-black, tied to the gold */
+      --black-soft:#15130f;   /* raised dark surfaces */
+      --cream:#f6f3ec;        /* light sections */
+      --cream-2:#ece7db;
+      --gold:#c9a84c;
+      --gold-light:#e4c779;
+      --gold-deep:#a9882a;
+      --ink:#f4f1e9;          /* text on dark */
+      --muted:#9a948a;        /* muted text on dark */
+      --muted-dark:#6f6a60;   /* muted text on light */
+      --line:rgba(201,168,76,.22);
     }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { background: var(--navy); color: var(--text); font-family: 'Inter', sans-serif; overflow-x: hidden; }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{background:var(--black);color:var(--ink);font-family:'Jost',sans-serif;font-weight:300;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+    h1,h2,h3,.serif{font-family:'Fraunces',serif}
+    a{color:inherit}
+    img{display:block;max-width:100%}
 
-    /* ── HERO ── */
-    .hero {
-      min-height: 100vh;
-      display: flex; align-items: center;
-      background: linear-gradient(135deg, #040d1c 0%, #071022 50%, #0d1a35 100%);
-      position: relative; overflow: hidden;
-    }
-    .hero::before {
-      content: '';
-      position: absolute; inset: 0;
-      background: radial-gradient(ellipse 60% 70% at 70% 50%, rgba(201,168,76,0.07) 0%, transparent 70%);
-    }
-    .hero-grid {
-      max-width: 1200px; margin: 0 auto; padding: 80px 40px;
-      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
-    }
-    .hero-eyebrow {
-      font-size: 0.72rem; letter-spacing: 0.25em; text-transform: uppercase;
-      color: var(--gold); margin-bottom: 20px;
-    }
-    .hero h1 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(2.8rem, 5vw, 4.4rem);
-      font-weight: 300; line-height: 1.1;
-      color: var(--white); margin-bottom: 24px;
-    }
-    .hero h1 em { font-style: italic; color: var(--gold); }
-    .hero-sub {
-      font-size: 1.05rem; line-height: 1.7; color: var(--gray);
-      margin-bottom: 40px; max-width: 480px;
-    }
-    .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
-    .btn-primary {
-      background: var(--gold); color: var(--navy);
-      padding: 14px 28px; border-radius: 2px;
-      font-size: 0.82rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-      text-decoration: none; transition: all 0.25s;
-    }
-    .btn-primary:hover { background: var(--gold-light); }
-    .btn-outline {
-      border: 1px solid rgba(201,168,76,0.4); color: var(--gold);
-      padding: 14px 28px; border-radius: 2px;
-      font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase;
-      text-decoration: none; transition: all 0.25s;
-    }
-    .btn-outline:hover { border-color: var(--gold); background: rgba(201,168,76,0.05); }
+    .wrap{max-width:1180px;margin:0 auto;padding:0 40px}
 
-    .hero-photo {
-      position: relative; display: flex; justify-content: center;
-    }
-    .hero-photo-placeholder {
-      width: 420px; height: 520px;
-      background: linear-gradient(160deg, #0d1a35 0%, #131f3a 100%);
-      border: 1px solid rgba(201,168,76,0.2);
-      border-radius: 4px;
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      color: var(--gray); text-align: center; padding: 40px;
-      position: relative; overflow: hidden;
-    }
-    .hero-photo-placeholder::after {
-      content: '';
-      position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
-      background: linear-gradient(90deg, transparent, var(--gold), transparent);
-    }
-    .photo-icon { font-size: 3rem; margin-bottom: 16px; opacity: 0.3; }
-    .photo-label { font-size: 0.8rem; letter-spacing: 0.1em; opacity: 0.5; }
+    /* labels: a short gold rule + sentence-case word, no tracked caps */
+    .label{display:inline-flex;align-items:center;gap:14px;font-size:.8rem;letter-spacing:.04em;color:var(--gold);font-weight:400}
+    .label::before{content:"";width:34px;height:1px;background:var(--gold);opacity:.7}
 
-    /* Decorative line */
-    .hero-deco {
-      position: absolute; right: 0; top: 0; bottom: 0; width: 1px;
-      background: linear-gradient(180deg, transparent, rgba(201,168,76,0.3), transparent);
-    }
+    .btn{display:inline-block;font-family:'Jost',sans-serif;font-size:.86rem;font-weight:400;letter-spacing:.06em;
+      padding:15px 30px;text-decoration:none;transition:.3s;cursor:pointer;border-radius:1px}
+    .btn-gold{background:var(--gold);color:#1a1507}
+    .btn-gold:hover{background:var(--gold-light)}
+    .btn-ghost{border:1px solid var(--line);color:var(--ink)}
+    .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
 
-    /* ── STATS BAR ── */
-    .stats-bar {
-      background: var(--gold);
-      padding: 24px 40px;
-    }
-    .stats-inner {
-      max-width: 1100px; margin: 0 auto;
-      display: grid; grid-template-columns: repeat(4, 1fr);
-      gap: 16px; text-align: center;
-    }
-    .stat-item { color: var(--navy); }
-    .stat-num {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 2.2rem; font-weight: 600; line-height: 1;
-      display: block;
-    }
-    .stat-label { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; opacity: 0.8; }
+    /* ───────── HERO ───────── */
+    .hero{position:relative;min-height:94vh;display:flex;align-items:center;
+      background:radial-gradient(130% 120% at 82% 20%, #171410 0%, var(--black) 58%)}
+    .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center;padding-top:60px;padding-bottom:60px}
+    .hero-eyebrow{margin-bottom:34px}
+    .hero h1{font-weight:300;font-size:clamp(2.9rem,5.4vw,5rem);line-height:1.04;letter-spacing:-.01em}
+    .hero h1 .two{display:block;font-style:italic;font-weight:400;color:var(--gold)}
+    .hero p.lead{margin:30px 0 42px;max-width:30em;font-size:1.06rem;line-height:1.75;color:var(--muted)}
+    .hero-actions{display:flex;gap:16px;flex-wrap:wrap}
 
-    /* ── PROCEDURES ── */
-    .section { padding: 100px 40px; }
-    .section-inner { max-width: 1100px; margin: 0 auto; }
-    .section-eyebrow {
-      font-size: 0.72rem; letter-spacing: 0.25em; text-transform: uppercase;
-      color: var(--gold); margin-bottom: 16px;
-    }
-    .section-title {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(2rem, 3.5vw, 3rem);
-      font-weight: 300; color: var(--white); margin-bottom: 16px; line-height: 1.15;
-    }
-    .section-sub { color: var(--gray); font-size: 1rem; line-height: 1.7; max-width: 560px; margin-bottom: 60px; }
+    .portrait{position:relative;aspect-ratio:4/5;width:100%;max-width:430px;margin-left:auto;
+      border:1px solid var(--line);padding:14px;background:linear-gradient(160deg,#141109,#0c0a07)}
+    .portrait img{width:100%;height:100%;object-fit:cover}
+    .portrait .seal{position:absolute;left:-1px;bottom:34px;background:var(--gold);color:#1a1507;
+      padding:16px 22px;max-width:62%}
+    .portrait .seal b{font-family:'Fraunces',serif;font-weight:400;font-size:1.5rem;display:block;line-height:1}
+    .portrait .seal span{font-size:.74rem;letter-spacing:.03em}
 
-    .procedures-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
-    }
-    .proc-card {
-      background: var(--navy2);
-      padding: 48px 36px;
-      text-decoration: none;
-      position: relative; overflow: hidden;
-      transition: background 0.3s;
-      display: block;
-    }
-    .proc-card::before {
-      content: '';
-      position: absolute; top: 0; left: 0; right: 0; height: 2px;
-      background: var(--gold); transform: scaleX(0); transition: transform 0.35s;
-    }
-    .proc-card:hover { background: #0f1f3d; }
-    .proc-card:hover::before { transform: scaleX(1); }
-    .proc-num {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 3.5rem; font-weight: 300; color: rgba(201,168,76,0.15);
-      line-height: 1; margin-bottom: 24px; display: block;
-    }
-    .proc-card h3 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.6rem; font-weight: 400; color: var(--white);
-      margin-bottom: 14px; line-height: 1.2;
-    }
-    .proc-card p { font-size: 0.88rem; color: var(--gray); line-height: 1.7; margin-bottom: 28px; }
-    .proc-link {
-      font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase;
-      color: var(--gold); display: inline-flex; align-items: center; gap: 8px;
-    }
-    .proc-link::after { content: '→'; transition: transform 0.2s; }
-    .proc-card:hover .proc-link::after { transform: translateX(4px); }
+    /* ───────── FIGURES STRIP ───────── */
+    .figures{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0e0c09}
+    .figures .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-top:0;padding-bottom:0}
+    .fig{padding:34px 24px;text-align:center;border-left:1px solid rgba(201,168,76,.1)}
+    .fig:first-child{border-left:none}
+    .fig b{font-family:'Fraunces',serif;font-weight:400;font-size:2.4rem;color:var(--gold);display:block;line-height:1}
+    .fig span{display:block;margin-top:8px;font-size:.82rem;color:var(--muted);letter-spacing:.02em}
 
-    /* ── BIO ── */
-    .bio-section {
-      background: var(--navy2);
-      padding: 100px 40px;
-    }
-    .bio-inner {
-      max-width: 1100px; margin: 0 auto;
-      display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; align-items: start;
-    }
-    .bio-photo-wrap { position: relative; }
-    .bio-photo {
-      width: 100%; aspect-ratio: 3/4;
-      background: linear-gradient(160deg, #131f3a 0%, #0d1a35 100%);
-      border: 1px solid rgba(201,168,76,0.2);
-      border-radius: 4px;
-      display: flex; align-items: center; justify-content: center;
-      flex-direction: column; color: var(--gray); text-align: center; padding: 40px;
-    }
-    .bio-photo-tag {
-      position: absolute; bottom: -16px; right: -16px;
-      background: var(--gold); color: var(--navy);
-      padding: 20px 24px; text-align: center;
-    }
-    .bio-photo-tag strong { display: block; font-size: 2rem; font-family: 'Cormorant Garamond', serif; line-height: 1; }
-    .bio-photo-tag span { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; }
+    /* ───────── SERVICES (editorial index) ───────── */
+    .services{padding:120px 0 40px}
+    .head{max-width:620px;margin-bottom:64px}
+    .head h2{font-weight:300;font-size:clamp(2.1rem,3.6vw,3.1rem);line-height:1.12;margin:22px 0 0}
+    .svc{display:grid;grid-template-columns:.35fr 1fr auto;gap:40px;align-items:baseline;
+      padding:40px 10px;border-top:1px solid rgba(201,168,76,.14);text-decoration:none;transition:.35s;position:relative}
+    .svc:last-of-type{border-bottom:1px solid rgba(201,168,76,.14)}
+    .svc .kicker{font-size:.8rem;color:var(--gold);letter-spacing:.03em}
+    .svc h3{font-weight:400;font-size:clamp(1.7rem,2.6vw,2.3rem);line-height:1.1;transition:.35s}
+    .svc p{color:var(--muted);max-width:30em;line-height:1.7;font-size:.96rem}
+    .svc .go{font-size:.82rem;color:var(--muted);white-space:nowrap;transition:.35s;align-self:center}
+    .svc:hover{background:linear-gradient(90deg,rgba(201,168,76,.06),transparent)}
+    .svc:hover h3{color:var(--gold)}
+    .svc:hover .go{color:var(--gold)}
 
-    .bio-content .section-eyebrow { margin-bottom: 16px; }
-    .bio-content h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(2rem, 3vw, 2.8rem);
-      font-weight: 300; color: var(--white); margin-bottom: 8px; line-height: 1.1;
-    }
-    .bio-content h2 em { color: var(--gold); font-style: italic; }
-    .bio-subtitle { font-size: 0.85rem; color: var(--gold); letter-spacing: 0.1em; margin-bottom: 28px; }
-    .bio-text { color: var(--gray); font-size: 0.95rem; line-height: 1.85; margin-bottom: 16px; }
+    /* ───────── BIO (light section) ───────── */
+    .bio{background:var(--cream);color:#1a1813;padding:120px 0}
+    .bio .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+    .bio .label{color:var(--gold-deep)}
+    .bio .label::before{background:var(--gold-deep)}
+    .bio-portrait{position:relative;aspect-ratio:3/4;border:1px solid rgba(169,136,42,.3);padding:12px;background:#efe9db}
+    .bio-portrait img{width:100%;height:100%;object-fit:cover}
+    .bio h2{font-weight:300;font-size:clamp(2rem,3.4vw,2.9rem);line-height:1.08;margin:20px 0 6px;color:#171310}
+    .bio h2 em{font-style:italic;color:var(--gold-deep)}
+    .bio .role{color:var(--gold-deep);font-size:.92rem;letter-spacing:.02em;margin-bottom:26px}
+    .bio p.body{color:#4a453c;line-height:1.85;margin-bottom:16px;font-size:1rem;max-width:34em}
+    .creds{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0}
+    .cred{border:1px solid rgba(169,136,42,.28);padding:12px 18px;background:rgba(201,168,76,.07)}
+    .cred small{display:block;font-size:.68rem;letter-spacing:.08em;color:var(--gold-deep);margin-bottom:3px;text-transform:uppercase}
+    .cred span{font-size:.92rem;color:#2a251d}
+    .units{display:flex;flex-wrap:wrap;gap:8px 26px;margin:28px 0 34px;list-style:none}
+    .units li{font-size:.95rem;color:#3a352c;display:flex;align-items:center;gap:10px}
+    .units li::before{content:"";width:6px;height:6px;background:var(--gold-deep);transform:rotate(45deg)}
 
-    .bio-credentials {
-      margin: 36px 0;
-      display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
-    }
-    .credential {
-      background: rgba(201,168,76,0.05);
-      border: 1px solid rgba(201,168,76,0.12);
-      padding: 16px 20px; border-radius: 2px;
-    }
-    .credential-label { font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
-    .credential-value { font-size: 0.9rem; color: var(--white); }
+    /* ───────── JOURNAL ───────── */
+    .journal{padding:120px 0}
+    .posts{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:60px}
+    .post{text-decoration:none;display:block;border:1px solid rgba(201,168,76,.12);background:#0f0d09;transition:.35s}
+    .post:hover{border-color:var(--line);transform:translateY(-5px)}
+    .post .ph{aspect-ratio:3/2;overflow:hidden}
+    .post .ph img{width:100%;height:100%;object-fit:cover;transition:.5s}
+    .post:hover .ph img{transform:scale(1.04)}
+    .post .meta{padding:26px}
+    .post .cat{font-size:.74rem;letter-spacing:.06em;color:var(--gold);margin-bottom:12px}
+    .post h3{font-weight:400;font-size:1.35rem;line-height:1.28;margin-bottom:10px}
+    .post p{color:var(--muted);font-size:.9rem;line-height:1.6}
 
-    .bio-units { margin-top: 32px; }
-    .bio-units h4 { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
-    .unit-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-    .unit-list li {
-      display: flex; align-items: center; gap: 12px;
-      font-size: 0.9rem; color: var(--text);
-    }
-    .unit-list li::before { content: '◆'; color: var(--gold); font-size: 0.5rem; }
+    /* ───────── INSTAGRAM ───────── */
+    .insta{padding:40px 0 120px}
+    .insta .head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;max-width:none;margin-bottom:44px}
+    .insta .head h2{margin-top:14px}
+    .ig-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+    .ig-cell{position:relative;aspect-ratio:1;border:1px solid rgba(201,168,76,.16);background:#100d09;
+      display:flex;align-items:center;justify-content:center;text-decoration:none;overflow:hidden;transition:.35s}
+    .ig-cell img{width:100%;height:100%;object-fit:cover}
+    .ig-cell svg{width:26px;height:26px;fill:rgba(201,168,76,.5);transition:.35s}
+    .ig-cell:hover{border-color:var(--gold)}
+    .ig-cell:hover svg{fill:var(--gold)}
+    @media (max-width:960px){.ig-grid{grid-template-columns:repeat(3,1fr)}.insta .head{flex-direction:column;align-items:flex-start}}
 
-    /* ── BLOG PREVIEW ── */
-    .blog-preview { padding: 100px 40px; }
-    .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; }
-    .blog-card {
-      background: var(--navy2); border: 1px solid rgba(201,168,76,0.1);
-      border-radius: 4px; overflow: hidden;
-      text-decoration: none; transition: border-color 0.3s, transform 0.3s;
-    }
-    .blog-card:hover { border-color: rgba(201,168,76,0.4); transform: translateY(-4px); }
-    .blog-card-img {
-      height: 180px;
-      background: linear-gradient(135deg, #0d1a35, #131f3a);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--gray); font-size: 0.75rem; letter-spacing: 0.1em;
-    }
-    .blog-card-body { padding: 24px; }
-    .blog-tag { font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
-    .blog-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: var(--white); line-height: 1.3; margin-bottom: 10px; }
-    .blog-card p { font-size: 0.83rem; color: var(--gray); line-height: 1.6; }
-    .blog-read { margin-top: 16px; font-size: 0.75rem; letter-spacing: 0.1em; color: var(--gold); text-transform: uppercase; }
+    /* ───────── CTA ───────── */
+    .cta{position:relative;padding:130px 0;text-align:center;
+      background:linear-gradient(180deg,var(--black),#141109)}
+    .cta h2{font-weight:300;font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.1;max-width:14em;margin:22px auto 20px}
+    .cta h2 em{font-style:italic;color:var(--gold)}
+    .cta p{color:var(--muted);margin-bottom:38px;font-size:1.05rem}
+    .cta .label{justify-content:center}
+    .cta-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
 
-    /* ── CTA BANNER ── */
-    .cta-banner {
-      background: linear-gradient(135deg, #0d1a35 0%, #071022 100%);
-      border-top: 1px solid rgba(201,168,76,0.2);
-      border-bottom: 1px solid rgba(201,168,76,0.2);
-      padding: 80px 40px; text-align: center;
-    }
-    .cta-banner h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(2rem, 4vw, 3.2rem);
-      font-weight: 300; color: var(--white); margin-bottom: 16px;
-    }
-    .cta-banner h2 em { color: var(--gold); font-style: italic; }
-    .cta-banner p { color: var(--gray); margin-bottom: 36px; font-size: 1rem; }
-    .cta-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    /* ───────── FOOTER ───────── */
+    footer{background:#070605;border-top:1px solid rgba(201,168,76,.14);padding:70px 0 40px}
+    footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:50px}
+    .f-brand .mark{font-family:'Fraunces',serif;font-size:1.5rem;color:var(--ink);letter-spacing:.14em}
+    .f-brand p{color:var(--muted);margin-top:16px;max-width:26em;line-height:1.7;font-size:.92rem}
+    footer h4{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;font-weight:400}
+    footer ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+    footer a,footer li{color:var(--muted);text-decoration:none;font-size:.92rem}
+    footer a:hover{color:var(--gold)}
+    .f-bottom{border-top:1px solid rgba(201,168,76,.1);margin-top:50px;padding-top:26px;
+      display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--muted-dark);font-size:.82rem}
 
-    @media (max-width: 900px) {
-      .hero-grid, .bio-inner { grid-template-columns: 1fr; gap: 48px; }
-      .hero-photo { order: -1; }
-      .hero-photo-placeholder { width: 100%; height: 340px; }
-      .procedures-grid, .blog-grid { grid-template-columns: 1fr; }
-      .stats-inner { grid-template-columns: repeat(2, 1fr); }
-      .bio-credentials { grid-template-columns: 1fr; }
-      .section, .bio-section, .blog-preview { padding: 64px 20px; }
-      .hero-grid { padding: 60px 20px; }
-      .stats-bar { padding: 24px 20px; }
-      .cta-banner { padding: 64px 20px; }
+    @media (max-width:960px){
+      .wrap{padding:0 22px}
+      .hero .wrap{grid-template-columns:1fr;gap:48px}
+      .portrait{order:-1;max-width:330px;margin:0}
+      .figures .wrap{grid-template-columns:repeat(2,1fr)}
+      .fig:nth-child(2){border-left:none}
+      .fig:nth-child(3),.fig:nth-child(4){border-top:1px solid rgba(201,168,76,.1)}
+      .svc{grid-template-columns:1fr;gap:12px;padding:30px 6px}
+      .svc .kicker{order:-1}
+      .svc .go{display:none}
+      .bio .wrap{grid-template-columns:1fr;gap:46px}
+      .bio-portrait{max-width:340px}
+      .posts{grid-template-columns:1fr}
+      .services,.bio,.journal{padding:72px 0}
+      .cta{padding:84px 0}
+      footer .wrap{grid-template-columns:1fr;gap:34px}
     }
+    @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
   </style>
 </head>
 <body>
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-deco"></div>
-    <div class="hero-grid">
-      <div class="hero-content">
-        <p class="hero-eyebrow">Estética Avançada · São Paulo</p>
-        <h1>
-          Realce a sua<br>
-          <em>melhor versão</em>
-        </h1>
-        <p class="hero-sub">
-          Procedimentos de alta precisão para harmonização facial e corporal, com tecnologia de ponta e o olhar clínico do Dr. Nilmar Bispo — mais de 16 anos transformando autoestima.
-        </p>
+    <div class="wrap">
+      <div>
+        <span class="label hero-eyebrow">Enfermagem estética avançada em São Paulo</span>
+        <h1>A sua melhor versão,<span class="two">com precisão clínica.</span></h1>
+        <p class="lead">Harmonização facial e corporal, Endolaser e protocolos dermatológicos conduzidos pelo Enf. Nilmar Bispo — dezesseis anos unindo rigor técnico e cuidado humano.</p>
         <div class="hero-actions">
-          <a href="https://wa.me/5511966504825?text=Olá!+Gostaria+de+agendar+uma+avaliação+gratuita." target="_blank" class="btn-primary">Agendar Avaliação Gratuita</a>
-          <a href="#procedimentos" class="btn-outline">Conhecer Procedimentos</a>
+          <a class="btn btn-gold" href="https://wa.me/5511966504825?text=Olá!+Gostaria+de+agendar+uma+avaliação." target="_blank" rel="noopener">Agendar avaliação</a>
+          <a class="btn btn-ghost" href="#procedimentos">Ver procedimentos</a>
         </div>
       </div>
-      <div class="hero-photo">
-        <div class="hero-photo-placeholder">
-          <!-- Substitua por: <img src="img/dr-nilmar-hero.jpg" alt="Dr. Nilmar Bispo" style="width:100%;height:100%;object-fit:cover;border-radius:4px"> -->
-          <div class="photo-icon">📷</div>
-          <p class="photo-label">Foto do Dr. Nilmar Bispo<br>na clínica (inserir aqui)</p>
-        </div>
+      <div class="portrait">
+        <img src="img/dr-nilmar-hero.jpg" alt="Enf. Nilmar Bispo na clínica">
+        <div class="seal"><b>16 anos</b><span>de prática em estética e saúde</span></div>
       </div>
     </div>
   </section>
 
-  <!-- STATS -->
-  <div class="stats-bar">
-    <div class="stats-inner">
-      <div class="stat-item">
-        <span class="stat-num">16+</span>
-        <span class="stat-label">Anos de Experiência</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-num">3</span>
-        <span class="stat-label">Unidades em SP</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-num">10k+</span>
-        <span class="stat-label">Pacientes Atendidos</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-num">100%</span>
-        <span class="stat-label">Foco no Resultado</span>
-      </div>
+  <!-- FIGURES -->
+  <div class="figures">
+    <div class="wrap">
+      <div class="fig"><b>16</b><span>anos de experiência</span></div>
+      <div class="fig"><b>3</b><span>unidades em São Paulo</span></div>
+      <div class="fig"><b>+10 mil</b><span>atendimentos realizados</span></div>
+      <div class="fig"><b>Gratuita</b><span>primeira avaliação</span></div>
     </div>
   </div>
 
-  <!-- PROCEDIMENTOS -->
-  <section class="section" id="procedimentos">
-    <div class="section-inner">
-      <p class="section-eyebrow">O que fazemos</p>
-      <h2 class="section-title">Procedimentos<br>especializados</h2>
-      <p class="section-sub">Cada tratamento é personalizado para o seu perfil, com protocolos baseados em evidências e estética de alto padrão.</p>
-
-      <div class="procedures-grid">
-        <a href="/harmonizacao-facial" class="proc-card">
-          <span class="proc-num">01</span>
-          <h3>Harmonização Facial</h3>
-          <p>Preenchimento labial, contorno facial, rinomodelação, botox e muito mais. Resultados naturais que realçam a sua beleza original.</p>
-          <span class="proc-link">Saiba mais</span>
-        </a>
-        <a href="/harmonizacao-corporal" class="proc-card">
-          <span class="proc-num">02</span>
-          <h3>Harmonização Corporal</h3>
-          <p>Bioestimuladores, fios de sustentação, tratamento de celulite e definição corporal com tecnologia não-invasiva de última geração.</p>
-          <span class="proc-link">Saiba mais</span>
-        </a>
-        <a href="/endolaser" class="proc-card">
-          <span class="proc-num">03</span>
-          <h3>Endolaser</h3>
-          <p>Tecnologia laser de alta precisão para redução de gordura localizada e contorno corporal sem cirurgia. 1ª sessão com resultado visível.</p>
-          <span class="proc-link">Saiba mais</span>
-        </a>
+  <!-- SERVICES -->
+  <section class="services" id="procedimentos">
+    <div class="wrap">
+      <div class="head">
+        <span class="label">O que fazemos</span>
+        <h2>Procedimentos conduzidos com protocolo, segurança e estética de alto padrão.</h2>
       </div>
+
+      <a class="svc" href="/harmonizacao-facial">
+        <span class="kicker">Rosto</span>
+        <div>
+          <h3>Harmonização facial</h3>
+        </div>
+        <p>Preenchimento, botox, rinomodelação e contorno com resultados naturais que respeitam os seus traços.</p>
+        <span class="go">Saiba mais</span>
+      </a>
+
+      <a class="svc" href="/harmonizacao-corporal">
+        <span class="kicker">Corpo</span>
+        <div>
+          <h3>Harmonização corporal</h3>
+        </div>
+        <p>Bioestimuladores, fios de sustentação e definição corporal com tecnologia não invasiva de última geração.</p>
+        <span class="go">Saiba mais</span>
+      </a>
+
+      <a class="svc" href="/endolaser">
+        <span class="kicker">Tecnologia</span>
+        <div>
+          <h3>Endolaser</h3>
+        </div>
+        <p>Laser de alta precisão para gordura localizada e contorno corporal sem cirurgia, com resultado visível desde a primeira sessão.</p>
+        <span class="go">Saiba mais</span>
+      </a>
     </div>
   </section>
 
   <!-- BIO -->
-  <section class="bio-section" id="bio">
-    <div class="bio-inner">
-      <div class="bio-photo-wrap">
-        <div class="bio-photo">
-          <!-- Substitua por: <img src="img/dr-nilmar-bio.jpg" alt="Dr. Nilmar Bispo" style="width:100%;height:100%;object-fit:cover;border-radius:4px"> -->
-          <div class="photo-icon" style="font-size:2.5rem;opacity:0.3">📷</div>
-          <p style="font-size:0.78rem;opacity:0.45;letter-spacing:0.08em;margin-top:12px">Foto do Dr. Nilmar<br>na clínica (inserir aqui)</p>
-        </div>
-        <div class="bio-photo-tag">
-          <strong>16+</strong>
-          <span>anos de<br>experiência</span>
-        </div>
+  <section class="bio" id="sobre">
+    <div class="wrap">
+      <div class="bio-portrait">
+        <img src="img/dr-nilmar-bio.jpg" alt="Enf. Nilmar Bispo">
       </div>
-
-      <div class="bio-content">
-        <p class="section-eyebrow">Quem é</p>
-        <h2>Dr. <em>Nilmar Bispo</em></h2>
-        <p class="bio-subtitle">Enfermeiro Especialista em Enfermagem Estética e Dermatológica · COREN-SP [INSERIR]</p>
-
-        <p class="bio-text">
-          O Enf. Nilmar Bispo é referência em enfermagem estética e dermatológica em São Paulo, com mais de 16 anos dedicados à saúde integrativa e à arte de cuidar. Sua abordagem une o rigor técnico da enfermagem com uma visão holística do paciente, buscando sempre resultados que respeitem a individualidade de cada pessoa.
-        </p>
-        <p class="bio-text">
-          Pioneiro no uso do Endolaser na região do ABC Paulista, o Enf. Nilmar acumula milhares de procedimentos realizados com segurança e precisão. Especialista em curativos, feridas complexas e estética dermatológica, sua formação está em constante evolução — com participação nos principais congressos nacionais de enfermagem estética e saúde integrativa.
-        </p>
-        <p class="bio-text">
-          Além da excelência técnica, o diferencial está no acolhimento humanizado: cada consulta é uma parceria entre profissional e paciente, com escuta ativa, olhar clínico e plano personalizado para os melhores resultados em estética e saúde.
-        </p>
-
-        <div class="bio-credentials">
-          <div class="credential">
-            <div class="credential-label">Especialidade</div>
-            <div class="credential-value">Enfermagem Estética e Dermatológica</div>
-          </div>
-
-          <div class="credential">
-            <div class="credential-label">Membro</div>
-            <div class="credential-value">Saúde Integrativa & Wound Care</div>
-          </div>
-          <div class="credential">
-            <div class="credential-label">Destaque</div>
-            <div class="credential-value">Pioneiro em Endolaser no ABC</div>
-          </div>
+      <div>
+        <span class="label">Quem conduz</span>
+        <h2>Enf. <em>Nilmar Bispo</em></h2>
+        <p class="role">Enfermagem estética e dermatológica · COREN-SP</p>
+        <p class="body">Referência em enfermagem estética e dermatológica em São Paulo, o Enf. Nilmar Bispo dedica mais de dezesseis anos à saúde integrativa e à arte de cuidar. Sua abordagem une o rigor técnico da enfermagem a uma visão holística do paciente, buscando resultados que respeitem a individualidade de cada pessoa.</p>
+        <p class="body">Pioneiro no uso do Endolaser na região do ABC Paulista, acumula milhares de procedimentos realizados com segurança e precisão, e especialização em curativos e feridas complexas.</p>
+        <div class="creds">
+          <div class="cred"><small>Especialidade</small><span>Enfermagem estética e dermatológica</span></div>
+          <div class="cred"><small>Destaque</small><span>Pioneiro em Endolaser no ABC</span></div>
+          <div class="cred"><small>Atuação</small><span>Saúde integrativa &amp; wound care</span></div>
         </div>
-
-        <div class="bio-units">
-          <h4>Unidades de Atendimento</h4>
-          <ul class="unit-list">
-            <li>São Bernardo do Campo</li>
-            <li>Tatuapé</li>
-            <li>Paulista (próximo ao Metrô Brigadeiro)</li>
-          </ul>
-        </div>
-
-        <div style="margin-top:36px">
-          <a href="https://wa.me/5511966504825?text=Olá+Dr.+Nilmar!+Gostaria+de+agendar+uma+consulta." target="_blank" class="btn-primary">Agendar com Dr. Nilmar</a>
-        </div>
+        <ul class="units">
+          <li>São Bernardo do Campo</li>
+          <li>Tatuapé</li>
+          <li>Paulista</li>
+        </ul>
+        <a class="btn btn-gold" href="https://wa.me/5511966504825?text=Olá+Dr.+Nilmar!+Gostaria+de+agendar+uma+consulta." target="_blank" rel="noopener">Agendar com o Enf. Nilmar</a>
       </div>
     </div>
   </section>
 
-  <!-- BLOG PREVIEW -->
-  <section class="blog-preview">
-    <div class="section-inner">
-      <p class="section-eyebrow">Conteúdo & Educação</p>
-      <h2 class="section-title">Blog da Clínica</h2>
-      <p class="section-sub">Informação de qualidade sobre estética, procedimentos e cuidados. Produzido pelo Enf. Nilmar para você tomar decisões com segurança.</p>
-
-      <div class="blog-grid">
-        <a href="blog/endolaser-o-que-e.html" class="blog-card">
-          <div class="blog-card-img">IMAGEM DO POST</div>
-          <div class="blog-card-body">
-            <p class="blog-tag">Endolaser</p>
-            <h3>O que é o Endolaser e como funciona?</h3>
-            <p>Tudo sobre o procedimento que está revolucionando o contorno corporal sem cirurgia.</p>
-            <p class="blog-read">Ler artigo →</p>
+  <!-- JOURNAL -->
+  <section class="journal" id="blog">
+    <div class="wrap">
+      <div class="head">
+        <span class="label">Conteúdo</span>
+        <h2>Para decidir com informação de qualidade.</h2>
+      </div>
+      <div class="posts">
+        <a class="post" href="/blog/endolaser-o-que-e">
+          <div class="ph"><img src="img/blog-endolaser.jpg" alt="Endolaser"></div>
+          <div class="meta">
+            <p class="cat">Endolaser</p>
+            <h3>O que é o Endolaser e como funciona</h3>
+            <p>Entenda o procedimento que está mudando o contorno corporal sem cirurgia.</p>
           </div>
         </a>
-        <a href="blog/harmonizacao-facial-guia.html" class="blog-card">
-          <div class="blog-card-img">IMAGEM DO POST</div>
-          <div class="blog-card-body">
-            <p class="blog-tag">Harmonização Facial</p>
-            <h3>Guia completo de harmonização facial</h3>
-            <p>Botox, preenchimento, rinomodelação: saiba qual procedimento é certo para você.</p>
-            <p class="blog-read">Ler artigo →</p>
+        <a class="post" href="/blog">
+          <div class="ph"><img src="img/facial-intro.jpg" alt="Harmonização facial"></div>
+          <div class="meta">
+            <p class="cat">Harmonização facial</p>
+            <h3>Botox, preenchimento ou rinomodelação?</h3>
+            <p>Qual procedimento combina com o seu rosto e o seu objetivo.</p>
           </div>
         </a>
-        <a href="blog/cuidados-pos-procedimento.html" class="blog-card">
-          <div class="blog-card-img">IMAGEM DO POST</div>
-          <div class="blog-card-body">
-            <p class="blog-tag">Cuidados</p>
-            <h3>Cuidados essenciais pós-procedimento estético</h3>
-            <p>Como garantir o melhor resultado e recuperação após os tratamentos na clínica.</p>
-            <p class="blog-read">Ler artigo →</p>
+        <a class="post" href="/blog">
+          <div class="ph"><img src="img/drenagem-intro.jpg" alt="Cuidados"></div>
+          <div class="meta">
+            <p class="cat">Cuidados</p>
+            <h3>Cuidados essenciais no pós-procedimento</h3>
+            <p>Como garantir o melhor resultado e uma recuperação tranquila.</p>
           </div>
         </a>
       </div>
+      <div style="text-align:center;margin-top:52px">
+        <a class="btn btn-ghost" href="/blog">Ver todos os artigos</a>
+      </div>
+    </div>
+  </section>
 
-      <div style="text-align:center;margin-top:48px">
-        <a href="/blog" class="btn-outline">Ver todos os artigos</a>
+  <!-- INSTAGRAM -->
+  <section class="insta" id="instagram">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <span class="label">No Instagram</span>
+          <h2>@drnilmarbispo</h2>
+        </div>
+        <a class="btn btn-ghost" href="https://instagram.com/drnilmarbispo" target="_blank" rel="noopener">Seguir no Instagram</a>
+      </div>
+      <!-- FEED-INSTAGRAM: este bloco será substituído pelo feed que atualiza sozinho assim que o widget for conectado -->
+      <div class="ig-grid" id="ig-feed">
+        <a class="ig-cell" href="https://instagram.com/drnilmarbispo" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3 0 4.1.06 1 .05 1.6.2 2 .35.5.2.9.44 1.3.84.4.4.64.8.84 1.3.15.4.3 1 .35 2 .06 1.1.06 1.4.06 4.1s0 3-.06 4.1c-.05 1-.2 1.6-.35 2-.2.5-.44.9-.84 1.3-.4.4-.8.64-1.3.84-.4.15-1 .3-2 .35-1.1.06-1.4.06-4.1.06s-3 0-4.1-.06c-1-.05-1.6-.2-2-.35-.5-.2-.9-.44-1.3-.84-.4-.4-.64-.8-.84-1.3-.15-.4-.3-1-.35-2C2.01 15 2 14.7 2 12s0-3 .06-4.1c.05-1 .2-1.6.35-2 .2-.5.44-.9.84-1.3.4-.4.8-.64 1.3-.84.4-.15 1-.3 2-.35C9 2.01 9.3 2 12 2zm0 1.8c-2.66 0-2.98.01-4 .06-.85.04-1.3.18-1.6.3-.4.16-.7.35-1 .65-.3.3-.5.6-.65 1-.12.3-.26.75-.3 1.6-.05 1.02-.06 1.34-.06 4s.01 2.98.06 4c.04.85.18 1.3.3 1.6.16.4.35.7.65 1 .3.3.6.5 1 .65.3.12.75.26 1.6.3 1.02.05 1.34.06 4 .06s2.98 0 4-.06c.85-.04 1.3-.18 1.6-.3.4-.16.7-.35 1-.65.3-.3.5-.6.65-1 .12-.3.26-.75.3-1.6.05-1.02.06-1.34.06-4s0-2.98-.06-4c-.04-.85-.18-1.3-.3-1.6-.16-.4-.35-.7-.65-1-.3-.3-.6-.5-1-.65-.3-.12-.75-.26-1.6-.3-1.02-.05-1.34-.06-4-.06zm0 3.06a5.14 5.14 0 110 10.28 5.14 5.14 0 010-10.28zm0 8.48a3.34 3.34 0 100-6.68 3.34 3.34 0 000 6.68zm6.54-8.69a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/></svg></a>
+        <a class="ig-cell" href="https://instagram.com/drnilmarbispo" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3 0 4.1.06 1 .05 1.6.2 2 .35.5.2.9.44 1.3.84.4.4.64.8.84 1.3.15.4.3 1 .35 2 .06 1.1.06 1.4.06 4.1s0 3-.06 4.1c-.05 1-.2 1.6-.35 2-.2.5-.44.9-.84 1.3-.4.4-.8.64-1.3.84-.4.15-1 .3-2 .35-1.1.06-1.4.06-4.1.06s-3 0-4.1-.06c-1-.05-1.6-.2-2-.35-.5-.2-.9-.44-1.3-.84-.4-.4-.64-.8-.84-1.3-.15-.4-.3-1-.35-2C2.01 15 2 14.7 2 12s0-3 .06-4.1c.05-1 .2-1.6.35-2 .2-.5.44-.9.84-1.3.4-.4.8-.64 1.3-.84.4-.15 1-.3 2-.35C9 2.01 9.3 2 12 2zm0 1.8c-2.66 0-2.98.01-4 .06-.85.04-1.3.18-1.6.3-.4.16-.7.35-1 .65-.3.3-.5.6-.65 1-.12.3-.26.75-.3 1.6-.05 1.02-.06 1.34-.06 4s.01 2.98.06 4c.04.85.18 1.3.3 1.6.16.4.35.7.65 1 .3.3.6.5 1 .65.3.12.75.26 1.6.3 1.02.05 1.34.06 4 .06s2.98 0 4-.06c.85-.04 1.3-.18 1.6-.3.4-.16.7-.35 1-.65.3-.3.5-.6.65-1 .12-.3.26-.75.3-1.6.05-1.02.06-1.34.06-4s0-2.98-.06-4c-.04-.85-.18-1.3-.3-1.6-.16-.4-.35-.7-.65-1-.3-.3-.6-.5-1-.65-.3-.12-.75-.26-1.6-.3-1.02-.05-1.34-.06-4-.06zm0 3.06a5.14 5.14 0 110 10.28 5.14 5.14 0 010-10.28zm0 8.48a3.34 3.34 0 100-6.68 3.34 3.34 0 000 6.68zm6.54-8.69a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/></svg></a>
+        <a class="ig-cell" href="https://instagram.com/drnilmarbispo" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3 0 4.1.06 1 .05 1.6.2 2 .35.5.2.9.44 1.3.84.4.4.64.8.84 1.3.15.4.3 1 .35 2 .06 1.1.06 1.4.06 4.1s0 3-.06 4.1c-.05 1-.2 1.6-.35 2-.2.5-.44.9-.84 1.3-.4.4-.8.64-1.3.84-.4.15-1 .3-2 .35-1.1.06-1.4.06-4.1.06s-3 0-4.1-.06c-1-.05-1.6-.2-2-.35-.5-.2-.9-.44-1.3-.84-.4-.4-.64-.8-.84-1.3-.15-.4-.3-1-.35-2C2.01 15 2 14.7 2 12s0-3 .06-4.1c.05-1 .2-1.6.35-2 .2-.5.44-.9.84-1.3.4-.4.8-.64 1.3-.84.4-.15 1-.3 2-.35C9 2.01 9.3 2 12 2zm0 1.8c-2.66 0-2.98.01-4 .06-.85.04-1.3.18-1.6.3-.4.16-.7.35-1 .65-.3.3-.5.6-.65 1-.12.3-.26.75-.3 1.6-.05 1.02-.06 1.34-.06 4s.01 2.98.06 4c.04.85.18 1.3.3 1.6.16.4.35.7.65 1 .3.3.6.5 1 .65.3.12.75.26 1.6.3 1.02.05 1.34.06 4 .06s2.98 0 4-.06c.85-.04 1.3-.18 1.6-.3.4-.16.7-.35 1-.65.3-.3.5-.6.65-1 .12-.3.26-.75.3-1.6.05-1.02.06-1.34.06-4s0-2.98-.06-4c-.04-.85-.18-1.3-.3-1.6-.16-.4-.35-.7-.65-1-.3-.3-.6-.5-1-.65-.3-.12-.75-.26-1.6-.3-1.02-.05-1.34-.06-4-.06zm0 3.06a5.14 5.14 0 110 10.28 5.14 5.14 0 010-10.28zm0 8.48a3.34 3.34 0 100-6.68 3.34 3.34 0 000 6.68zm6.54-8.69a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/></svg></a>
+        <a class="ig-cell" href="https://instagram.com/drnilmarbispo" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3 0 4.1.06 1 .05 1.6.2 2 .35.5.2.9.44 1.3.84.4.4.64.8.84 1.3.15.4.3 1 .35 2 .06 1.1.06 1.4.06 4.1s0 3-.06 4.1c-.05 1-.2 1.6-.35 2-.2.5-.44.9-.84 1.3-.4.4-.8.64-1.3.84-.4.15-1 .3-2 .35-1.1.06-1.4.06-4.1.06s-3 0-4.1-.06c-1-.05-1.6-.2-2-.35-.5-.2-.9-.44-1.3-.84-.4-.4-.64-.8-.84-1.3-.15-.4-.3-1-.35-2C2.01 15 2 14.7 2 12s0-3 .06-4.1c.05-1 .2-1.6.35-2 .2-.5.44-.9.84-1.3.4-.4.8-.64 1.3-.84.4-.15 1-.3 2-.35C9 2.01 9.3 2 12 2zm0 1.8c-2.66 0-2.98.01-4 .06-.85.04-1.3.18-1.6.3-.4.16-.7.35-1 .65-.3.3-.5.6-.65 1-.12.3-.26.75-.3 1.6-.05 1.02-.06 1.34-.06 4s.01 2.98.06 4c.04.85.18 1.3.3 1.6.16.4.35.7.65 1 .3.3.6.5 1 .65.3.12.75.26 1.6.3 1.02.05 1.34.06 4 .06s2.98 0 4-.06c.85-.04 1.3-.18 1.6-.3.4-.16.7-.35 1-.65.3-.3.5-.6.65-1 .12-.3.26-.75.3-1.6.05-1.02.06-1.34.06-4s0-2.98-.06-4c-.04-.85-.18-1.3-.3-1.6-.16-.4-.35-.7-.65-1-.3-.3-.6-.5-1-.65-.3-.12-.75-.26-1.6-.3-1.02-.05-1.34-.06-4-.06zm0 3.06a5.14 5.14 0 110 10.28 5.14 5.14 0 010-10.28zm0 8.48a3.34 3.34 0 100-6.68 3.34 3.34 0 000 6.68zm6.54-8.69a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/></svg></a>
+        <a class="ig-cell" href="https://instagram.com/drnilmarbispo" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3 0 4.1.06 1 .05 1.6.2 2 .35.5.2.9.44 1.3.84.4.4.64.8.84 1.3.15.4.3 1 .35 2 .06 1.1.06 1.4.06 4.1s0 3-.06 4.1c-.05 1-.2 1.6-.35 2-.2.5-.44.9-.84 1.3-.4.4-.8.64-1.3.84-.4.15-1 .3-2 .35-1.1.06-1.4.06-4.1.06s-3 0-4.1-.06c-1-.05-1.6-.2-2-.35-.5-.2-.9-.44-1.3-.84-.4-.4-.64-.8-.84-1.3-.15-.4-.3-1-.35-2C2.01 15 2 14.7 2 12s0-3 .06-4.1c.05-1 .2-1.6.35-2 .2-.5.44-.9.84-1.3.4-.4.8-.64 1.3-.84.4-.15 1-.3 2-.35C9 2.01 9.3 2 12 2zm0 1.8c-2.66 0-2.98.01-4 .06-.85.04-1.3.18-1.6.3-.4.16-.7.35-1 .65-.3.3-.5.6-.65 1-.12.3-.26.75-.3 1.6-.05 1.02-.06 1.34-.06 4s.01 2.98.06 4c.04.85.18 1.3.3 1.6.16.4.35.7.65 1 .3.3.6.5 1 .65.3.12.75.26 1.6.3 1.02.05 1.34.06 4 .06s2.98 0 4-.06c.85-.04 1.3-.18 1.6-.3.4-.16.7-.35 1-.65.3-.3.5-.6.65-1 .12-.3.26-.75.3-1.6.05-1.02.06-1.34.06-4s0-2.98-.06-4c-.04-.85-.18-1.3-.3-1.6-.16-.4-.35-.7-.65-1-.3-.3-.6-.5-1-.65-.3-.12-.75-.26-1.6-.3-1.02-.05-1.34-.06-4-.06zm0 3.06a5.14 5.14 0 110 10.28 5.14 5.14 0 010-10.28zm0 8.48a3.34 3.34 0 100-6.68 3.34 3.34 0 000 6.68zm6.54-8.69a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/></svg></a>
+        <a class="ig-cell" href="https://instagram.com/drnilmarbispo" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3 0 4.1.06 1 .05 1.6.2 2 .35.5.2.9.44 1.3.84.4.4.64.8.84 1.3.15.4.3 1 .35 2 .06 1.1.06 1.4.06 4.1s0 3-.06 4.1c-.05 1-.2 1.6-.35 2-.2.5-.44.9-.84 1.3-.4.4-.8.64-1.3.84-.4.15-1 .3-2 .35-1.1.06-1.4.06-4.1.06s-3 0-4.1-.06c-1-.05-1.6-.2-2-.35-.5-.2-.9-.44-1.3-.84-.4-.4-.64-.8-.84-1.3-.15-.4-.3-1-.35-2C2.01 15 2 14.7 2 12s0-3 .06-4.1c.05-1 .2-1.6.35-2 .2-.5.44-.9.84-1.3.4-.4.8-.64 1.3-.84.4-.15 1-.3 2-.35C9 2.01 9.3 2 12 2zm0 1.8c-2.66 0-2.98.01-4 .06-.85.04-1.3.18-1.6.3-.4.16-.7.35-1 .65-.3.3-.5.6-.65 1-.12.3-.26.75-.3 1.6-.05 1.02-.06 1.34-.06 4s.01 2.98.06 4c.04.85.18 1.3.3 1.6.16.4.35.7.65 1 .3.3.6.5 1 .65.3.12.75.26 1.6.3 1.02.05 1.34.06 4 .06s2.98 0 4-.06c.85-.04 1.3-.18 1.6-.3.4-.16.7-.35 1-.65.3-.3.5-.6.65-1 .12-.3.26-.75.3-1.6.05-1.02.06-1.34.06-4s0-2.98-.06-4c-.04-.85-.18-1.3-.3-1.6-.16-.4-.35-.7-.65-1-.3-.3-.6-.5-1-.65-.3-.12-.75-.26-1.6-.3-1.02-.05-1.34-.06-4-.06zm0 3.06a5.14 5.14 0 110 10.28 5.14 5.14 0 010-10.28zm0 8.48a3.34 3.34 0 100-6.68 3.34 3.34 0 000 6.68zm6.54-8.69a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/></svg></a>
       </div>
     </div>
   </section>
 
   <!-- CTA -->
-  <section class="cta-banner">
-    <h2>Pronto para a sua <em>transformação</em>?</h2>
-    <p>Agende sua avaliação gratuita e descubra o procedimento ideal para você.</p>
-    <div class="cta-actions">
-      <a href="https://wa.me/5511966504825?text=Olá!+Gostaria+de+agendar+uma+avaliação+gratuita." target="_blank" class="btn-primary">Agendar via WhatsApp</a>
-      <a href="https://wa.me/5511966504825?text=Olá!+Gostaria+de+saber+os+valores+dos+procedimentos." target="_blank" class="btn-outline">Consultar Valores</a>
+  <section class="cta">
+    <div class="wrap">
+      <span class="label">Agende</span>
+      <h2>Pronto para a sua <em>transformação</em>?</h2>
+      <p>Avaliação gratuita para descobrir o procedimento ideal para você.</p>
+      <div class="cta-actions">
+        <a class="btn btn-gold" href="https://wa.me/5511966504825?text=Olá!+Gostaria+de+agendar+uma+avaliação+gratuita." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+        <a class="btn btn-ghost" href="https://wa.me/5511966504825?text=Olá!+Gostaria+de+saber+os+valores+dos+procedimentos." target="_blank" rel="noopener">Consultar valores</a>
+      </div>
     </div>
   </section>
 
