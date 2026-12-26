@@ -118,7 +118,7 @@
     <div class="footer-inner">
       <div class="footer-brand">
         <span class="footer-logo">ANI·HU</span>
-        <p>Enfermagem estética e dermatológica com o Enf. Nilmar Bispo. Harmonização facial e corporal, Endolaser e saúde integrativa em São Paulo.</p>
+        <p>Harmonização facial e corporal com o Enf. Nilmar Bispo em São Paulo.</p>
       </div>
       <div class="footer-col">
         <h4>Procedimentos</h4>
