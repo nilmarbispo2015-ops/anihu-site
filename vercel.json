@@ -9,7 +9,6 @@
     { "source": "/lips-code", "destination": "/lips-code/index.html" },
     { "source": "/blog", "destination": "/blog/index.html" },
     { "source": "/curativos", "destination": "/curativos/index.html" },
-    { "source": "/saude-integrativa", "destination": "/saude-integrativa/index.html" },
     { "source": "/catalogo", "destination": "/catalogo/index.html" },
     { "source": "/blog/:slug", "destination": "/blog/:slug/index.html" }
   ],
